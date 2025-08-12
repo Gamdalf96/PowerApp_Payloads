@@ -1,0 +1,49 @@
+/*----------------------
+~ North Color Pallete ~
+----------------------*/
+gColors = {
+    // Primary Colors
+    InkBlue: ColorValue("#001E41"),
+    DarkTeal: ColorValue("#003B41"),
+    Teal: ColorValue("#004F5C"),
+    Grey: ColorValue("#596E7A"),
+    DarkLilac: ColorValue("#89819A"),
+    Cyanlite: ColorValue("#00C2F3"),
+    Mint: ColorValue("#00D5AC"),
+    Lilac: ColorValue("#DED1FA"),
+    SkyBlue: ColorValue("#D2F5FC"),
+    Celeste: ColorValue("#DEF9FF"),
+    White: ColorValue("#FFFFFF"),
+    
+    // Tints & Tones
+    DarkTeal80: ColorValue("#7C8D94"),
+    DarkTeal40: ColorValue("#99B1B3"),
+    Teal80: ColorValue("#33727D"),
+    Teal40: ColorValue("#99B9BE"),
+    Grey80: ColorValue("#7C8D94"),
+    Grey40: ColorValue("#BDC5C9"),
+    DarkLilac80: ColorValue("#A09BAE"),
+    DarkLilac40: ColorValue("#D0CDD7"),
+    Cyanlite80: ColorValue("#33CFF6"),
+    Cyanlite40: ColorValue("#99E7FA"),
+    Mint80: ColorValue("#72CCB5"),
+    Mint40: ColorValue("#99EEDE"),
+    Lilac80: ColorValue("#E4DAFB"),
+    Lilac40: ColorValue("#F2EDFD"),
+    
+    // 50% Fades
+    InkFade50: RGBA(0,30,65,0.5),
+    DarkTealFade50: RGBA(0,59,65,0.5),
+    TealFade50: RGBA(0,79,92,0.5),
+    GreyFade50: RGBA(89,110,112,0.5),
+    DarkLilacFade50: RGBA(137,129,154,0.5),
+    CyanliteFade50: RGBA(137,129,154,0.5),
+    MintFade50: RGBA(0,213,172,0.5),
+    LilacFade50: RGBA(222, 209, 250, 0.5),
+    SkyBlueFade50: RGBA(210, 245, 252, 0.5),
+    CelesteFade50: RGBA(222, 249, 255, 0.5),
+    
+    // Secondary Feature Colors
+    BlankField: ColorValue("#F8F8F9"), 
+    BlankFill: ColorValue("#F3F3F3")
+};
